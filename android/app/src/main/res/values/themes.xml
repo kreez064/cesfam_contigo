@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.CesfamContigo" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1e3a8a</item>
+        <item name="colorPrimaryDark">#172554</item>
+        <item name="colorAccent">#1d4ed8</item>
+    </style>
+</resources>

@@ -1,0 +1,36 @@
+{
+  "name": "cesfam-contigo",
+  "version": "1.0.0",
+  "description": "Sistema CESFAM Contigo - Portal móvil de pacientes y panel SOME para Centro de Salud Familiar (Chile)",
+  "type": "module",
+  "scripts": {
+    "seed": "node server/db/seed.js",
+    "server": "node server/index.js",
+    "client": "vite",
+    "dev": "concurrently -n API,WEB -c cyan,green \"node --watch server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "vitest run --reporter=verbose"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "postcss": "^8.4.49",
+    "supertest": "^7.0.0",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.5"
+  }
+}
